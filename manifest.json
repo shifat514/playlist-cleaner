@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Playlist Cleaner",
+  "version": "1.3.0",
+  "description": "Bulk remove videos from your YouTube playlists with composable filters (title, year, duration, channels).",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js", "panel.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Playlist Cleaner"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["styles.css"],
+      "matches": ["https://www.youtube.com/*"]
+    }
+  ]
+}
