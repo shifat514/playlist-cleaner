@@ -37,32 +37,45 @@ Selection is **sticky across filter changes** — accumulate across multiple mat
 
 ---
 
-## How to Install (without Chrome Web Store)
+## Installation
 
-1. **Clone or download this repo**
+> The extension is not on the Chrome Web Store yet — install it manually in under a minute.
 
-   ```
-   git clone https://github.com/you/playlist-cleaner.git
-   ```
-   Or download as a ZIP and extract it.
+### Step 1 — Download the code
 
-2. **Open Chrome Extensions**
+**Option A: Git**
+```bash
+git clone https://github.com/shifat514/playlist-cleaner.git
+```
 
-   Navigate to `chrome://extensions`.
+**Option B: ZIP**
+1. Go to [github.com/shifat514/playlist-cleaner](https://github.com/shifat514/playlist-cleaner)
+2. Click the green **Code** button → **Download ZIP**
+3. Extract the ZIP — you'll get a `playlist-cleaner` folder
 
-3. **Enable Developer Mode**
+### Step 2 — Load into Chrome
 
-   Toggle **Developer mode** on (top-right corner).
+1. Open Chrome and go to `chrome://extensions`
+2. Toggle **Developer mode** on (top-right corner)
 
-4. **Load the extension**
+   ![Developer mode toggle in the top-right of chrome://extensions]
 
-   Click **Load unpacked** and select the folder containing `manifest.json`.
+3. Click **Load unpacked**
+4. Select the `playlist-cleaner` folder (the one containing `manifest.json`)
+5. The extension icon appears in your Chrome toolbar
 
-5. **Navigate to a playlist you own**
+   > If you don't see the icon, click the puzzle piece 🧩 in the toolbar and pin **Playlist Cleaner**
 
-   Open any `youtube.com/playlist?list=...` URL. The panel appears automatically — or click the toolbar icon to toggle it.
+### Step 3 — Use it
 
-> **Firefox**: Use `about:debugging → This Firefox → Load Temporary Add-on` and select `manifest.json`. MV3 support in Firefox is still maturing; some interactions may differ.
+- **On a playlist you own:** visit `youtube.com/playlist?list=...` — the panel opens automatically in the top-right corner
+- **On any other YouTube page:** click the toolbar icon to open the playlist picker and jump to a playlist
+
+That's it. No account, no API key, no login to anything other than YouTube itself.
+
+> **Keeping it updated:** when new changes are pushed here, re-download/pull the folder and click the refresh icon on the extension card in `chrome://extensions`.
+
+> **Firefox:** `about:debugging` → **This Firefox** → **Load Temporary Add-on** → select `manifest.json`. Note the extension resets on browser restart in Firefox until it's signed.
 
 ---
 
